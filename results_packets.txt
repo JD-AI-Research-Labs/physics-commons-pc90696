@@ -1,0 +1,2 @@
+Packet derivative identities: 3072
+Cases with a nonzero mixed term: 3024

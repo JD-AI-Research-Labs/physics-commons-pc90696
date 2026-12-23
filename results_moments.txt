@@ -1,0 +1,1 @@
+Exact first and third double commutator checks on momentum vectors: 36
